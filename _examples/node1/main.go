@@ -9,11 +9,11 @@ import (
 	"syscall"
 
 	"github.com/litesql/go-ha"
-	sqlite3ha "github.com/litesql/go-sqlite3-ha"
+	sqlite3ha "github.com/litesql/go-sqlite3-hctree-ha"
 )
 
 func main() {
-	c, err := sqlite3ha.NewConnector("file:_examples/node1/my.db?_journal=WAL&_timeout=5000",
+	c, err := sqlite3ha.NewConnector("file:_examples/node1/my.db?hctree=1&_txlock=concurrent&_journal=WAL&_timeout=5000",
 		ha.WithName("node1"),
 		ha.WithGrpcPort(5000),
 		ha.WithGrpcToken("secret-token"),

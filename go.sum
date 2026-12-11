@@ -25,10 +25,8 @@ github.com/klauspost/compress v1.20.5 h1:rJj5VjH4xQxbnLphg6eqUcDxRFCw1jpMdDY9qXl
 github.com/klauspost/compress v1.20.5/go.mod h1:LUdAzn7YLVvxLpc7y3V1m40wESHTgc1422pwwBSKYuI=
 github.com/litesql/go-ha v0.18.1 h1:SOhluPaZv3FW6XqbH4agOM7kawCbmUeUvLReC2mPrqc=
 github.com/litesql/go-ha v0.18.1/go.mod h1:DFsT6IFY9p3wpZmTnukz6zI1z6U8uWz3ruWI/LnsnVM=
-github.com/litesql/go-sqlite3 v1.14.54 h1:u0ArhdiPg6nwXzp+z5QZqabsjluKuRyBf6uksddDPyo=
-github.com/litesql/go-sqlite3 v1.14.54/go.mod h1:RHjo2/v6uTMBbyFV9TN07BFzkBoTQNbw1VJzBrJVb88=
-github.com/mattn/go-sqlite3 v1.14.53 h1:mnTM0owzUMrKuLo+0w51NUiB0ir2Fo7kFXlPt/l3BGs=
-github.com/mattn/go-sqlite3 v1.14.53/go.mod h1:6JTjA44L93a0QCyJef5YvlPoKXntQPjzWv5gtm9sB6w=
+github.com/litesql/go-sqlite3-hctree v0.0.1 h1:tzKcsiO9ffQbfGYKeU+EuaInZwr4F9UUC7zp76BBuHQ=
+github.com/litesql/go-sqlite3-hctree v0.0.1/go.mod h1:jEcSPNDzGc5LdxmKPynmtHiF586oz3rH+sBMLgvjPAs=
 github.com/minio/highwayhash v1.0.4 h1:asJizugGgchQod2ja9NJlGOWq4s7KsAWr5XUc9Clgl4=
 github.com/minio/highwayhash v1.0.4/go.mod h1:GGYsuwP/fPD6Y9hMiXuapVvlIUEhFhMTh0rxU3ik1LQ=
 github.com/nats-io/graft v0.0.0-20260325174230-f9e6710ae36e h1:DddEGp8zDDnSZfhPwfK3nEIEzEf8eRN1gZh27CIMMoE=

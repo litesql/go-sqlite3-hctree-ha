@@ -15,7 +15,7 @@ import (
 
 	"github.com/litesql/go-ha"
 	sqlv1 "github.com/litesql/go-ha/api/sql/v1"
-	sqlite3ha "github.com/litesql/go-sqlite3-ha"
+	sqlite3ha "github.com/litesql/go-sqlite3-hctree-ha"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/credentials"
 	"google.golang.org/grpc/credentials/insecure"
@@ -26,7 +26,7 @@ import (
 // go run ./_examples/2pc/peer1
 func main() {
 	slog.SetLogLoggerLevel(slog.LevelDebug)
-	c, err := sqlite3ha.NewConnector("file:_examples/2pc/peer2/my.db?_pragma=busy_timeout(5000)&_pragma=journal_mode(WAL)&2pcPeers=http://localhost:6001&2pcTimeout=2s",
+	c, err := sqlite3ha.NewConnector("file:_examples/2pc/peer2/my.db?hctree=1&_txlock=concurrent&_timeout=5000&_journal=WAL&2pcPeers=http://localhost:6001&2pcTimeout=2s",
 		ha.WithGrpcPort(6002),
 		ha.WithName("node_two_phase_commit_2"),
 		ha.WithReplicationSubscriber(ha.NewNoopSubscriber()),

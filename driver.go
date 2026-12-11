@@ -7,7 +7,7 @@ import (
 	"fmt"
 
 	"github.com/litesql/go-ha"
-	"github.com/litesql/go-sqlite3"
+	"github.com/litesql/go-sqlite3-hctree"
 )
 
 var ErrTimedOut = ha.ErrTimedOut

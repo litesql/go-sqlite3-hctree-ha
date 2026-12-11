@@ -6,14 +6,14 @@ import (
 	"fmt"
 	"log/slog"
 
-	_ "github.com/litesql/go-sqlite3-ha"
+	_ "github.com/litesql/go-sqlite3-hctree-ha"
 )
 
 // You need to previously exec go run ./_examples/node1
 
 func main() {
 	slog.SetLogLoggerLevel(slog.LevelDebug)
-	db, err := sql.Open("sqlite3-ha", "file:_examples/node2/my.db?_journal=WAL&_timeout=5000&replicationURL=nats://localhost:4222&name=node2&grpcToken=secret-token&grpcInsecure=true&leaderProvider=static:localhost:5000")
+	db, err := sql.Open("sqlite3-ha", "file:_examples/node2/my.db?hctree=1&_txlock=concurrent&_journal=WAL&_timeout=5000&replicationURL=nats://localhost:4222&name=node2&grpcToken=secret-token&grpcInsecure=true&leaderProvider=static:localhost:5000")
 	if err != nil {
 		panic(err)
 	}

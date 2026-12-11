@@ -5,7 +5,7 @@ import (
 	"database/sql"
 	"fmt"
 
-	_ "github.com/litesql/go-sqlite3-ha"
+	_ "github.com/litesql/go-sqlite3-hctree-ha"
 )
 
 func main() {

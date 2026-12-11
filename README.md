@@ -1,6 +1,6 @@
 # go-sqlite3-ha
 
-Go database/sql driver based on [github.com/mattn/go-sqlite3](https://github.com/mattn/go-sqlite3), providing high availability for SQLite databases.
+Go database/sql driver based on [github.com/mattn/go-sqlite3](https://github.com/mattn/go-sqlite3) and HC-tree, providing high availability for SQLite databases.
 
 ## Features
 
@@ -15,7 +15,7 @@ Go database/sql driver based on [github.com/mattn/go-sqlite3](https://github.com
 ## Installation
 
 ```bash
-go get github.com/litesql/go-sqlite3-ha
+go get github.com/litesql/go-sqlite3-hctree-ha
 ```
 
 ## Usage
@@ -25,11 +25,11 @@ package main
 
 import (
     "database/sql"
-    _ "github.com/litesql/go-sqlite3-ha"
+    _ "github.com/litesql/go-sqlite3-hctree-ha"
 )
 
 func main() {
-    db, err := sql.Open("sqlite3-ha", "file:example.db?_journal=WAL&_timeout=5000&replicationURL=nats://broker:4222&name=node0")
+    db, err := sql.Open("sqlite3-ha", "file:example.db?hctree=1&_txlock=concurrent&_journal=WAL&_timeout=5000&replicationURL=nats://broker:4222&name=node0")
     if err != nil {
         panic(err)
     }
@@ -46,11 +46,11 @@ package main
 
 import (
     "database/sql"
-    sqlite3ha "github.com/litesql/go-sqlite3-ha"
+    sqlite3ha "github.com/litesql/go-sqlite3-hctree-ha"
 )
 
 func main() {
-    c, err := sqlite3.NewConnector("file:example.db?_journal=WAL&_timeout=5000",
+    c, err := sqlite3.NewConnector("file:example.db?hctree=1&_txlock=concurrent&_journal=WAL&_timeout=5000",
 		ha.WithName("node1"),
 		ha.WithEmbeddedNatsConfig(&ha.EmbeddedNatsConfig{
 			Port: 4222,

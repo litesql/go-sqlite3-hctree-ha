@@ -1,10 +1,10 @@
-module github.com/litesql/go-sqlite3-ha
+module github.com/litesql/go-sqlite3-hctree-ha
 
 go 1.26.0
 
 require (
 	github.com/litesql/go-ha v0.18.1
-	github.com/litesql/go-sqlite3 v1.14.54
+	github.com/litesql/go-sqlite3-hctree v0.0.1
 )
 
 require (
@@ -18,7 +18,6 @@ require (
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/hashicorp/golang-lru/v2 v2.0.7 // indirect
 	github.com/klauspost/compress v1.20.5 // indirect
-	github.com/mattn/go-sqlite3 v1.14.53 // indirect
 	github.com/minio/highwayhash v1.0.4 // indirect
 	github.com/nats-io/graft v0.0.0-20260325174230-f9e6710ae36e // indirect
 	github.com/nats-io/jwt/v2 v2.8.3 // indirect

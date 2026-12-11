@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/litesql/go-ha/hatest"
-	sqlite3ha "github.com/litesql/go-sqlite3-ha"
+	sqlite3ha "github.com/litesql/go-sqlite3-hctree-ha"
 )
 
 func TestDriverSuite(t *testing.T) {

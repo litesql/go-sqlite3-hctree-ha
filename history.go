@@ -2,7 +2,7 @@ package sqlite3ha
 
 import (
 	"github.com/litesql/go-ha"
-	"github.com/litesql/go-sqlite3"
+	"github.com/litesql/go-sqlite3-hctree"
 )
 
 type historyModule struct {

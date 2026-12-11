@@ -6,7 +6,7 @@ import (
 
 	"github.com/litesql/go-ha"
 	haconnect "github.com/litesql/go-ha/connect"
-	"github.com/litesql/go-sqlite3"
+	"github.com/litesql/go-sqlite3-hctree"
 )
 
 type hooksAdapter struct{}
