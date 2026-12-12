@@ -1,4 +1,4 @@
-# go-sqlite3-ha
+# go-sqlite3-hctree-ha
 
 Go database/sql driver based on [github.com/mattn/go-sqlite3](https://github.com/mattn/go-sqlite3) and HC-tree, providing high availability for SQLite databases.
 
